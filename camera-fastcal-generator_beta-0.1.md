@@ -2,6 +2,16 @@
 
 The _camera-fastcal-generator_ script is used to generate the Fast Calibration File (FastCal).
 
+## Dependencies
+
+The _camera-fastcal-generator_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
+
+* __python2.7__
+* __python-pip__
+* __exifread__ using the following command `# pip install exifread`
+* __tifffile__ using the following command `# pip install tifffile`
+* __numpy__ using the following command `# pip install numpy`
+
 ## Usage
 
 The _camera-fastcal-generator_ script expect the following parameters : 
