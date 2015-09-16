@@ -4,7 +4,7 @@ The _camera-downloader-build-modules_ script is used to generate the modules/mul
 
 ## Dependencies
 
-The _camera-fastcal-generator-flips_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
+The _camera-downloader-build-modules_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 
 * __python2.7__
 
