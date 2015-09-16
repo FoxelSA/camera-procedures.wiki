@@ -2,6 +2,12 @@
 
 The _camera-downloader-build-modules_ script is used to generate the modules/multiplexers table for rawdata-downloader.
 
+## Dependencies
+
+The _camera-fastcal-generator-flips_ has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
+
+* __python2.7__
+
 ## Usage
 
 The _camera-downloader-build-modules_ script expect the following parameters : 
